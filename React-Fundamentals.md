@@ -19,12 +19,13 @@
         - A component is nothing but a javascript function (with a capitalized name) that can be passed into React.createElement. The function arguments are the component props (the jsx element props).
         - Component.propTypes is a special object where one can add validators for the properties of a component. 
         - the prop-types package can be used to import default validators for propTypes.
-            - ```javascript
+
 import PropTypes from prop-types   
 Message.propTypes = {
       subject: PropTypes.string.isRequired,
       greeting: PropTypes.string.isRequired,
-    }```
+    }
+
     - 6. Styling
         - Inline
             - In html you can style an element inline by passing a string of css to the "style" attribute (with kebab-cased properties) `<div style="margin-top: 50px;">Some text</div>`
