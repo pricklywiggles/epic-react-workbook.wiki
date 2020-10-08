@@ -16,4 +16,4 @@ const gustavo = users?.["gus" + "tavo"]
 const third = users?.[3]
 ```
 - References:
-    - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining
+    - [Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining)
