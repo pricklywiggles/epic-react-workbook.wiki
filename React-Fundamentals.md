@@ -10,7 +10,9 @@
         * [[Loading and using react directly into an html page]]
     4. Using JSX
         - Play around with the JSX [babel REPL](https://babeljs.io/repl#?builtIns=App&code_lz=MYewdgzgLgBArgSxgXhgHgCYIG4D40QAOAhmLgBICmANtSGgPRGm7rNkDqIATtRo-3wMseAFBA&presets=react&prettier=true)
-        - [[What is interpolation?]]
+        - What is interpolation?
+            - The creation of a new data point from other existing data points.
+            - Example: String interpolation ``let fullName = `${name} ${lastName}` ``
         - [[Loading and using react with JSX directly into an html page]] 
     5. Creating custom components
         - [[What is JSX?]]
