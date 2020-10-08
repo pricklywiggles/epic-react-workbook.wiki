@@ -1,3 +1,5 @@
+Quick review of the most common
+
 - Find 
 ```javascript
 malamute = dogs.find(dog => dog.name === "Malamute")
