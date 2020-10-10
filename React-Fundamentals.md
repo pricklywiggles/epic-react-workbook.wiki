@@ -1,4 +1,4 @@
-* React Fundamentals
+
     1. Intro to Raw React APIs
         * [[What is declarative programming and how does it compare to Imperative programming?]]
         * Creating an element: 
