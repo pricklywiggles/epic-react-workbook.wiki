@@ -1,1 +1,1 @@
-[Epic React Notes]
+[Epic React Notes](https://github.com/pricklywiggles/epic-react-workbook/wiki/Notes-for-Epic-React-Workshops)
